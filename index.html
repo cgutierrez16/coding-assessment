@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Partify USA — Find Your Parts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="header">
+      <div class="logo-badge"><span>Partify USA</span></div>
+      <h1>Find <em>Your</em> Parts</h1>
+      <p>Select your vehicle specs to browse matching products.</p>
+    </div>
+
+    <div class="card">
+      <div class="fields">
+
+        <div class="field">
+          <label for="sel-year"><span class="step-num">1</span> Year</label>
+          <select id="sel-year">
+            <option value="">— Select Year —</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sel-make"><span class="step-num">2</span> Make</label>
+          <select id="sel-make" disabled>
+            <option value="">— Select Make —</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sel-model"><span class="step-num">3</span> Model</label>
+          <select id="sel-model" disabled>
+            <option value="">— Select Model —</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sel-type">
+            <span class="step-num">4</span> Product Type
+            <span class="optional">(optional)</span>
+          </label>
+          <select id="sel-type" disabled>
+            <option value="">— All Products —</option>
+          </select>
+        </div>
+
+      </div>
+
+      <hr class="divider"/>
+
+      <div class="submit-row">
+        <button type="submit" id="btn-go" disabled>View Products &rarr;</button>
+        <button type="button" class="reset-btn" id="btn-reset">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
